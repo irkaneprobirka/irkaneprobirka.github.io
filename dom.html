@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>DOM — Тихий путь</title>
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet" href="assets/css/dom.css">
+        <script src="assets/js/dom.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <div class="container header-content">
+                <a class="brand" href="index.html">
+                    <span class="logo" aria-hidden="true">
+                        <span class="petal petal-left"></span>
+                        <span class="petal petal-right"></span>
+                        <span class="petal petal-inner-left"></span>
+                        <span class="petal petal-inner-right"></span>
+                        <span class="petal petal-center"></span>
+                    </span>
+                    <span>Тихий путь</span>
+                </a>
+                <nav aria-label="Главное меню">
+                    <a href="index.html">Главная</a>
+                    <a href="philosophy.html">Восемь ступеней</a>
+                    <a href="assignments.html" class="active">Задания</a>
+                </nav>
+            </div>
+        </header>
+        <main class="container">
+            <section id="content">
+                <p><a href="assignments.html">← Все задания</a></p>
+                <h1>Задание DOM</h1>
+                <p class="subtitle">Вариант 1</p>
+                <p>
+                    <button class="button" id="create" type="button">Создать</button>
+                    <button class="button" id="recolor" type="button">Перекрасить</button>
+                </p>
+                <table id="phrases">
+                    <thead>
+                        <tr>
+                            <th scope="col">латинский язык</th>
+                            <th scope="col">русский язык</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </section>
+        </main>
+        <footer>
+            <div class="container">
+                <p>© 2026 Тихий путь. Философия йоги простыми словами.</p>
+                <p>Внимание к себе начинается с небольшой паузы.</p>
+            </div>
+        </footer>
+    </body>
+</html>

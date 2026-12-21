@@ -1,0 +1,76 @@
+/* Флажок запоминает клик без JavaScript. */
+.space-toggle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+/* Основной flexbox-элемент. */
+.space-flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    margin: 24px 0;
+    overflow: hidden;
+    border: 1px solid #d1e0e1;
+    background: white;
+    color: #333;
+    font: bold 14px Arial, sans-serif;
+    cursor: pointer;
+    user-select: none;
+}
+
+.space-toggle:focus-visible + .space-flex {
+    outline: 2px solid #526d4d;
+    outline-offset: 4px;
+}
+
+/* Скрываем все состояния, затем показываем нужное. */
+.space-state {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.space-state img {
+    width: auto;
+    height: 100px;
+    border-radius: 0;
+}
+
+.space-static { display: flex; }
+
+/* Наведение: плавно появляется Маск. */
+.space-flex:hover .space-static { display: none; }
+.space-flex:hover .space-hover {
+    display: flex;
+    animation: musk-appear 1.2s;
+}
+
+/* Клик: остаётся только ракета. */
+.space-toggle:checked + .space-flex .space-static,
+.space-toggle:checked + .space-flex .space-hover { display: none; }
+.space-toggle:checked + .space-flex .space-pressed { display: flex; }
+
+.space-pressed { gap: 32px; }
+.space-pressed img { animation: rocket-flight 3s forwards; }
+
+/* Сепия начинается через 1,8 секунды и плавно усиливается до конца полёта. */
+.space-toggle:checked + .space-flex {
+    filter: sepia(1);
+    transition: filter 1.2s 1.8s;
+}
+
+@keyframes musk-appear {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes rocket-flight {
+    from { transform: translate(-25px, 25px); }
+    to { transform: translate(25px, -25px); }
+}

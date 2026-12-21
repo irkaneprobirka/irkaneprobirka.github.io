@@ -1,0 +1,201 @@
+/* Рисунок 200 × 200 px. Координаты деталей отсчитываются от этого блока. */
+.dino {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin: 24px 0;
+    overflow: hidden;
+    background: white;
+    border: 1px solid #d1e0e1;
+}
+
+.dino span {
+    position: absolute;
+    display: block;
+}
+
+/* Хвост: закруглена только левая сторона, верхний правый угол острый. */
+.dino-tail {
+    left: 13px;
+    top: 33px;
+    width: 53px;
+    height: 102px;
+    background: #99c326;
+    border-radius: 100% 0 0 100% / 50% 0 0 50%;
+}
+
+/* Белый овал формирует внутренний изгиб и сужает хвост к острию. */
+.dino-tail::after {
+    content: "";
+    position: absolute;
+    left: 23px;
+    top: 0;
+    width: 72px;
+    height: 95px;
+    background: white;
+    border-radius: 50%;
+    rotate: -12deg;
+}
+
+/* Нижние лапы. Общие свойства записаны один раз для двух деталей. */
+.dino-back-leg, .dino-front-leg {
+    top: 140px;
+    width: 16px;
+    height: 35px;
+    background: #82ac28;
+    border-radius: 0 0 0 5px;
+}
+
+.dino-back-leg {
+    left: 105px;
+    top: 137px;
+    height: 32px;
+    background: #749b29;
+}
+
+.dino-front-leg {
+    left: 73px;
+}
+
+/* Стопа начинается от края ноги: получается цельная лапа. */
+.dino-back-leg::after, .dino-front-leg::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 43px;
+    height: 17px;
+    border-radius: 0 85% 5% 5px;
+    background: radial-gradient(ellipse at 75% 65%, #eff6d4, #82ac28 80%);
+}
+
+.dino-back-leg::after {
+    width: 36px;
+    background: radial-gradient(ellipse at 75% 65%, #e1e9d0, #749b29 80%);
+}
+
+/* Передние лапы: скруглённая полоска и короткая часть, опущенная вниз. */
+.dino-back-arm, .dino-front-arm {
+    top: 105px;
+    width: 32px;
+    height: 11px;
+    background: #80a923;
+    border-radius: 8px;
+    transform: rotate(17deg);
+}
+
+.dino-back-arm {
+    left: 132px;
+    background: #608520;
+}
+
+.dino-front-arm {
+    left: 109px;
+    top: 106px;
+}
+
+.dino-back-arm::after, .dino-front-arm::after {
+    content: "";
+    position: absolute;
+    right: -3px;
+    top: 1px;
+    width: 14px;
+    height: 23px;
+    background: inherit;
+    border-radius: 8px 8px 10px 10px;
+}
+
+/* Шея скрыта за головой и туловищем. */
+.dino-neck {
+    left: 119px;
+    top: 57px;
+    width: 31px;
+    height: 62px;
+    background: #99c326;
+    border-radius: 16px;
+    transform: rotate(34deg);
+}
+
+.dino-body {
+    left: 46px;
+    top: 84px;
+    width: 104px;
+    height: 70px;
+    border-radius: 50%;
+    background: radial-gradient(ellipse at 68% 72%, #f0f8d3, #99c326 78%);
+}
+
+/* Два тонких рожка. */
+.dino-horn-left, .dino-horn-right {
+    top: 28px;
+    width: 2px;
+    height: 20px;
+    background: #94b94d;
+}
+
+.dino-horn-left {
+    left: 149px;
+    transform: rotate(-18deg);
+}
+
+.dino-horn-right {
+    left: 165px;
+    transform: rotate(18deg);
+}
+
+.dino-head {
+    left: 128px;
+    top: 41px;
+    width: 55px;
+    height: 43px;
+    background: #99c326;
+    border-radius: 50% 55% 43% 42%;
+}
+
+/* Глаза и ноздри находятся внутри головы. */
+.dino-eye {
+    top: 6px;
+    width: 7px;
+    height: 14px;
+    background: #27351b;
+    border-radius: 50%;
+}
+
+.dino-eye-left { left: 22px; }
+.dino-eye-right { left: 34px; }
+
+.dino-eye::after {
+    content: "";
+    position: absolute;
+    left: 3px;
+    top: 6px;
+    width: 5px;
+    height: 5px;
+    background: white;
+    border-radius: 50%;
+}
+
+.dino-nostril {
+    top: 30px;
+    width: 5px;
+    height: 5px;
+    background: #304411;
+    border-radius: 50%;
+}
+
+.dino-nostril-left { left: 31px; top: 25px }
+.dino-nostril-right { left: 40px; top: 24px; }
+
+/* Четыре зубчика из рамок: крайние выше, средние ниже. */
+.dino-tooth {
+    top: 80px;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 7px solid #f6df1d;
+}
+
+.dino-tooth-one { left: 143px; top: 76px; transform: rotate(29deg); }
+.dino-tooth-two { left: 154px; }
+.dino-tooth-three { left: 163px; }
+.dino-tooth-four { left: 174px; top: 76px; transform: rotate(-28deg); }

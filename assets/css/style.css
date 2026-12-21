@@ -1,0 +1,366 @@
+/* Палитра: небесно-голубой фон, светлая матча и тёмные читаемые акценты */
+/* Общие настройки: отступы и размеры включаются в ширину блока */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f1f8fc;
+    color: #2f4545;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Общая ширина содержимого на всех страницах */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    line-height: 1.2;
+}
+
+h1 {
+    margin: 0 0 24px;
+    font-size: 52px;
+}
+
+h2 {
+    margin: 0 0 20px;
+    font-size: 34px;
+}
+
+h3 {
+    margin: 20px 0 12px;
+    font-size: 25px;
+}
+
+p {
+    margin: 0 0 18px;
+}
+
+a {
+    color: #526d4d;
+    text-underline-offset: 4px;
+}
+
+a:hover {
+    color: #2f4545;
+}
+
+a:focus-visible {
+    outline: 2px solid #526d4d;
+    outline-offset: 4px;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+section {
+    margin-bottom: 48px;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+/* Шапка и горизонтальное меню */
+header {
+    background-color: #e5f2fa;
+    padding: 22px 0;
+    border-bottom: 1px solid #d1e0e1;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+.active {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Лотос: один лепесток в центре и две зеркальные пары */
+.logo {
+    display: inline-block;
+    position: relative;
+    width: 64px;
+    height: 56px;
+    flex-shrink: 0;
+}
+
+/* Квадрат с острым верхним левым углом и тремя скруглёнными */
+.petal {
+    position: absolute;
+    left: 18px;
+    bottom: 10px;
+    width: 28px;
+    height: 28px;
+    border: 2px solid #526d4d;
+    border-radius: 0 75% 50% 75%;
+    background-color: #e8f0db;
+    transform-origin: center;
+}
+
+/* Внешние лепестки: одинаковый наклон в разные стороны */
+.petal-left {
+    transform: rotate(-15deg);
+}
+
+.petal-right {
+    transform: rotate(105deg);
+}
+
+/* Внутренние лепестки расположены ближе к центру */
+.petal-inner-left {
+    transform: rotate(15deg);
+    background-color: #d2e3bc;
+    z-index: 1;
+}
+
+.petal-inner-right {
+    transform: rotate(75deg);
+    background-color: #d2e3bc;
+    z-index: 1;
+}
+
+/* Поворот на 45 градусов направляет острый угол строго вверх */
+.petal-center {
+    transform: rotate(45deg);
+    background-color: #b4ce98;
+    z-index: 2;
+}
+
+/* Основание цветка */
+.logo::after {
+    content: "";
+    position: absolute;
+    left: 8px;
+    bottom: 3px;
+    width: 48px;
+    height: 8px;
+    border-bottom: 2px solid #526d4d;
+    border-radius: 50%;
+}
+
+/* Ряд из двух колонок. Обе колонки занимают одинаковое место */
+main {
+    padding-top: 40px;
+}
+
+.row {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+    margin-bottom: 48px;
+}
+
+.column {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero {
+    align-items: center;
+}
+
+.subtitle {
+    color: #526d4d;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #526d4d;
+    color: white;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #2f4545;
+    color: white;
+}
+
+/* Фотографии обрезаются по размеру блока, сохраняя пропорции */
+.hero img {
+    height: 440px;
+    object-fit: cover;
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* В портретной фотографии человек находится в нижней части кадра */
+.beach-photo {
+    object-position: center 78%;
+}
+
+/* Карточки переносятся на новый ряд при нехватке места */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    flex: 1 1 400px;
+    padding: 18px;
+    background-color: #fbfdf8;
+    border: 1px solid #d1e0e1;
+    border-radius: 6px;
+}
+
+.panel {
+    padding: 24px;
+    background-color: #e8f0db;
+    border-radius: 6px;
+}
+
+.step {
+    padding-bottom: 40px;
+    border-bottom: 1px solid #d1e0e1;
+}
+
+/* Подробная страница: оглавление и четыре части рассказа */
+.chapter-menu {
+    gap: 12px;
+}
+
+.chapter-menu a {
+    padding: 10px 18px;
+    border: 1px solid #d1e0e1;
+    border-radius: 4px;
+    background-color: #fafdff;
+}
+
+.chapter-menu a:hover {
+    background-color: #e8f0db;
+}
+
+.chapter-heading {
+    padding: 24px 0;
+    margin-bottom: 28px;
+    border-top: 2px solid #b5caa5;
+}
+
+/* Короткие списки принципов вместо длинного сплошного абзаца */
+.principles {
+    padding-left: 22px;
+}
+
+.principles li {
+    padding-bottom: 12px;
+}
+
+/* Вопросы и бытовые примеры выделены цветом и полосой слева */
+.reflection {
+    margin: 24px 0;
+    padding: 18px 22px;
+    border-left: 3px solid #87a7ba;
+    background-color: #e7f2fa;
+}
+
+.reflection h3 {
+    margin-top: 0;
+    font-size: 22px;
+}
+
+.reflection p {
+    margin-bottom: 0;
+}
+
+.photo-caption {
+    margin-top: 12px;
+    color: #526d4d;
+    font-size: 14px;
+}
+
+.comparison {
+    margin-bottom: 0;
+}
+
+.closing {
+    align-items: center;
+}
+
+/* Подвал */
+footer {
+    background-color: #e5f2fa;
+    padding: 28px 0;
+    border-top: 1px solid #d1e0e1;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 12px 0;
+}
+
+/* На телефонах блоки располагаются друг под другом */
+@media (max-width: 700px) {
+    .header-content, .row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .card {
+        flex: auto;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .panel {
+        padding: 18px;
+    }
+}

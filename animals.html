@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Животные — Тихий путь</title>
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet" href="assets/css/animals.css">
+        <script src="assets/js/animals.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <div class="container header-content">
+                <a class="brand" href="index.html">
+                    <span class="logo" aria-hidden="true">
+                        <span class="petal petal-left"></span>
+                        <span class="petal petal-right"></span>
+                        <span class="petal petal-inner-left"></span>
+                        <span class="petal petal-inner-right"></span>
+                        <span class="petal petal-center"></span>
+                    </span>
+                    <span>Тихий путь</span>
+                </a>
+                <nav aria-label="Главное меню">
+                    <a href="index.html">Главная</a>
+                    <a href="philosophy.html">Восемь ступеней</a>
+                    <a href="assignments.html" class="active">Задания</a>
+                </nav>
+            </div>
+        </header>
+        <main class="container">
+            <section id="content">
+                <p><a href="assignments.html">← Все задания</a></p>
+                <h1>Животные по категориям</h1>
+                <p>Разделите животных по количеству ног. Перетащите каждую фигуру в подходящую область. Дважды нажмите на фигуру, чтобы повернуть её на 30°.</p>
+                <div id="game">
+                    <div class="categories">
+                        <div class="category" data-group="four"><h2>Четыре лапы</h2></div>
+                        <div class="category" data-group="six"><h2>Шесть ног</h2></div>
+                        <div class="category" data-group="two"><h2>Две ноги</h2></div>
+                    </div>
+                    <button class="animal" type="button" data-group="four" aria-label="Кошка. Двойное нажатие для поворота."><img src="assets/images/cat.svg" alt="" draggable="false">Кошка</button>
+                    <button class="animal" type="button" data-group="two" aria-label="Курица. Двойное нажатие для поворота."><img src="assets/images/hen.svg" alt="" draggable="false">Курица</button>
+                    <button class="animal" type="button" data-group="six" aria-label="Божья коровка. Двойное нажатие для поворота."><img src="assets/images/ladybug.svg" alt="" draggable="false">Божья коровка</button>
+                    <button class="animal" type="button" data-group="six" aria-label="Бабочка. Двойное нажатие для поворота."><img src="assets/images/butterfly.svg" alt="" draggable="false">Бабочка</button>
+                    <button class="animal" type="button" data-group="four" aria-label="Собака. Двойное нажатие для поворота."><img src="assets/images/dog.svg" alt="" draggable="false">Собака</button>
+                    <button class="animal" type="button" data-group="two" aria-label="Попугай. Двойное нажатие для поворота."><img src="assets/images/parrot.svg" alt="" draggable="false">Попугай</button>
+                </div>
+                <p id="result" role="status"></p>
+            </section>
+        </main>
+        <footer>
+            <div class="container">
+                <p>© 2026 Тихий путь. Философия йоги простыми словами.</p>
+                <p>Внимание к себе начинается с небольшой паузы.</p>
+            </div>
+        </footer>
+    </body>
+</html>
+
+

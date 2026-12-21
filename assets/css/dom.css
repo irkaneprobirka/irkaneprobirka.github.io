@@ -1,0 +1,30 @@
+#phrases {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+#phrases th, #phrases td {
+    padding: 12px;
+    border: 1px solid #a9bdba;
+    text-align: left;
+    overflow-wrap: break-word;
+}
+
+#phrases th {
+    background-color: #e5f2fa;
+}
+
+.class1 {
+    background-color: #e8f0db;
+}
+
+.class2 {
+    background-color: #e7f2fa;
+}
+
+button.button {
+    border: 0;
+    font: inherit;
+    cursor: pointer;
+}
