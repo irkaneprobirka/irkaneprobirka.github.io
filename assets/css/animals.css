@@ -1,9 +1,21 @@
 #game {
-    position: relative;
-    padding-top: 250px;
     border: 1px solid #a9bdba;
     border-radius: 6px;
     background: #fbfdf8;
+}
+
+.drop-zone {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: flex-start;
+    gap: 20px;
+    padding: 20px;
+}
+
+.pool {
+    min-height: 180px;
+    padding: 35px;
 }
 
 .categories {
@@ -14,7 +26,8 @@
 
 .category {
     flex: 1;
-    height: 240px;
+    min-width: 0;
+    min-height: 260px;
     border: 2px dashed #87a7ba;
     border-radius: 6px;
     background: #e7f2fa;
@@ -22,12 +35,13 @@
 }
 
 .category h2 {
+    width: 100%;
     margin: 14px 0;
     font: bold 18px Arial, sans-serif;
 }
 
 .animal {
-    position: absolute;
+    flex-shrink: 0;
     width: 84px;
     height: 100px;
     padding: 4px;
@@ -36,9 +50,7 @@
     color: #2f4545;
     font: 14px Arial, sans-serif;
     cursor: grab;
-    touch-action: none;
     user-select: none;
-    z-index: 1;
 }
 
 .animal img {
@@ -49,11 +61,6 @@
 
 .animal:active {
     cursor: grabbing;
-}
-
-.animal:focus-visible {
-    outline: 2px solid #526d4d;
-    border-radius: 6px;
 }
 
 #result {
@@ -77,6 +84,5 @@
 
     .category {
         flex: auto;
-        height: 180px;
     }
 }

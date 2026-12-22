@@ -23,11 +23,6 @@
     user-select: none;
 }
 
-.space-toggle:focus-visible + .space-flex {
-    outline: 2px solid #526d4d;
-    outline-offset: 4px;
-}
-
 /* Скрываем все состояния, затем показываем нужное. */
 .space-state {
     display: none;
@@ -51,9 +46,8 @@
     animation: musk-appear 1.2s;
 }
 
-/* Клик: остаётся только ракета. */
-.space-toggle:checked + .space-flex .space-static,
-.space-toggle:checked + .space-flex .space-hover { display: none; }
+/* После нажатия скрываем все состояния, затем показываем ракету. */
+.space-toggle:checked + .space-flex .space-state { display: none; }
 .space-toggle:checked + .space-flex .space-pressed { display: flex; }
 
 .space-pressed { gap: 32px; }

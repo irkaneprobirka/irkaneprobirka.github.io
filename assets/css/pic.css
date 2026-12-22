@@ -1,4 +1,4 @@
-/* Рисунок 200 × 200 px. Координаты деталей отсчитываются от этого блока. */
+/* Координаты деталей отсчитываются от этого блока. */
 .dino {
     position: relative;
     width: 200px;
@@ -14,7 +14,7 @@
     display: block;
 }
 
-/* Хвост: закруглена только левая сторона, верхний правый угол острый. */
+/* Хвост */
 .dino-tail {
     left: 13px;
     top: 33px;
@@ -24,7 +24,6 @@
     border-radius: 100% 0 0 100% / 50% 0 0 50%;
 }
 
-/* Белый овал формирует внутренний изгиб и сужает хвост к острию. */
 .dino-tail::after {
     content: "";
     position: absolute;
@@ -37,7 +36,6 @@
     rotate: -12deg;
 }
 
-/* Нижние лапы. Общие свойства записаны один раз для двух деталей. */
 .dino-back-leg, .dino-front-leg {
     top: 140px;
     width: 16px;
@@ -57,7 +55,6 @@
     left: 73px;
 }
 
-/* Стопа начинается от края ноги: получается цельная лапа. */
 .dino-back-leg::after, .dino-front-leg::after {
     content: "";
     position: absolute;
@@ -105,7 +102,6 @@
     border-radius: 8px 8px 10px 10px;
 }
 
-/* Шея скрыта за головой и туловищем. */
 .dino-neck {
     left: 119px;
     top: 57px;
@@ -125,7 +121,6 @@
     background: radial-gradient(ellipse at 68% 72%, #f0f8d3, #99c326 78%);
 }
 
-/* Два тонких рожка. */
 .dino-horn-left, .dino-horn-right {
     top: 28px;
     width: 2px;
@@ -152,7 +147,6 @@
     border-radius: 50% 55% 43% 42%;
 }
 
-/* Глаза и ноздри находятся внутри головы. */
 .dino-eye {
     top: 6px;
     width: 7px;
@@ -186,7 +180,6 @@
 .dino-nostril-left { left: 31px; top: 25px }
 .dino-nostril-right { left: 40px; top: 24px; }
 
-/* Четыре зубчика из рамок: крайние выше, средние ниже. */
 .dino-tooth {
     top: 80px;
     height: 0;

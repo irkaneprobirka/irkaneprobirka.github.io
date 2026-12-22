@@ -1,5 +1,3 @@
-/* Палитра: небесно-голубой фон, светлая матча и тёмные читаемые акценты */
-/* Общие настройки: отступы и размеры включаются в ширину блока */
 * {
     box-sizing: border-box;
 }
@@ -13,7 +11,6 @@ body {
     line-height: 1.6;
 }
 
-/* Общая ширина содержимого на всех страницах */
 .container {
     width: 90%;
     max-width: 1200px;
@@ -176,7 +173,6 @@ nav a {
     border-radius: 50%;
 }
 
-/* Ряд из двух колонок. Обе колонки занимают одинаковое место */
 main {
     padding-top: 40px;
 }
@@ -217,7 +213,6 @@ main {
     color: white;
 }
 
-/* Фотографии обрезаются по размеру блока, сохраняя пропорции */
 .hero img {
     height: 440px;
     object-fit: cover;
@@ -228,7 +223,6 @@ main {
     object-fit: cover;
 }
 
-/* В портретной фотографии человек находится в нижней части кадра */
 .beach-photo {
     object-position: center 78%;
 }
@@ -259,7 +253,6 @@ main {
     border-bottom: 1px solid #d1e0e1;
 }
 
-/* Подробная страница: оглавление и четыре части рассказа */
 .chapter-menu {
     gap: 12px;
 }
@@ -281,7 +274,6 @@ main {
     border-top: 2px solid #b5caa5;
 }
 
-/* Короткие списки принципов вместо длинного сплошного абзаца */
 .principles {
     padding-left: 22px;
 }
@@ -290,7 +282,6 @@ main {
     padding-bottom: 12px;
 }
 
-/* Вопросы и бытовые примеры выделены цветом и полосой слева */
 .reflection {
     margin: 24px 0;
     padding: 18px 22px;
@@ -333,7 +324,6 @@ footer p {
     margin: 12px 0;
 }
 
-/* На телефонах блоки располагаются друг под другом */
 @media (max-width: 700px) {
     .header-content, .row {
         flex-direction: column;

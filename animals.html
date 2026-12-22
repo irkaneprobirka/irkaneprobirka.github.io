@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Животные — Тихий путь</title>
+        <title>Животные</title>
         <link rel="stylesheet" href="assets/css/style.css">
         <link rel="stylesheet" href="assets/css/animals.css">
         <script src="assets/js/animals.js" defer></script>
@@ -34,19 +34,21 @@
                 <h1>Животные по категориям</h1>
                 <p>Разделите животных по количеству ног. Перетащите каждую фигуру в подходящую область. Дважды нажмите на фигуру, чтобы повернуть её на 30°.</p>
                 <div id="game">
-                    <div class="categories">
-                        <div class="category" data-group="four"><h2>Четыре лапы</h2></div>
-                        <div class="category" data-group="six"><h2>Шесть ног</h2></div>
-                        <div class="category" data-group="two"><h2>Две ноги</h2></div>
+                    <div class="pool drop-zone">
+                        <button class="animal" draggable="true" type="button" data-group="four"><img src="assets/images/cat.svg" alt="" draggable="false">Кошка</button>
+                        <button class="animal" draggable="true" type="button" data-group="two"><img src="assets/images/hen.svg" alt="" draggable="false">Курица</button>
+                        <button class="animal" draggable="true" type="button" data-group="six"><img src="assets/images/ladybug.svg" alt="" draggable="false">Божья коровка</button>
+                        <button class="animal" draggable="true" type="button" data-group="six"><img src="assets/images/butterfly.svg" alt="" draggable="false">Бабочка</button>
+                        <button class="animal" draggable="true" type="button" data-group="four"><img src="assets/images/dog.svg" alt="" draggable="false">Собака</button>
+                        <button class="animal" draggable="true" type="button" data-group="two"><img src="assets/images/parrot.svg" alt="" draggable="false">Попугай</button>
                     </div>
-                    <button class="animal" type="button" data-group="four" aria-label="Кошка. Двойное нажатие для поворота."><img src="assets/images/cat.svg" alt="" draggable="false">Кошка</button>
-                    <button class="animal" type="button" data-group="two" aria-label="Курица. Двойное нажатие для поворота."><img src="assets/images/hen.svg" alt="" draggable="false">Курица</button>
-                    <button class="animal" type="button" data-group="six" aria-label="Божья коровка. Двойное нажатие для поворота."><img src="assets/images/ladybug.svg" alt="" draggable="false">Божья коровка</button>
-                    <button class="animal" type="button" data-group="six" aria-label="Бабочка. Двойное нажатие для поворота."><img src="assets/images/butterfly.svg" alt="" draggable="false">Бабочка</button>
-                    <button class="animal" type="button" data-group="four" aria-label="Собака. Двойное нажатие для поворота."><img src="assets/images/dog.svg" alt="" draggable="false">Собака</button>
-                    <button class="animal" type="button" data-group="two" aria-label="Попугай. Двойное нажатие для поворота."><img src="assets/images/parrot.svg" alt="" draggable="false">Попугай</button>
+                    <div class="categories">
+                        <div class="category drop-zone" data-group="four"><h2>Четыре лапы</h2></div>
+                        <div class="category drop-zone" data-group="six"><h2>Шесть ног</h2></div>
+                        <div class="category drop-zone" data-group="two"><h2>Две ноги</h2></div>
+                    </div>
                 </div>
-                <p id="result" role="status"></p>
+                <p id="result"></p>
             </section>
         </main>
         <footer>
@@ -57,5 +59,3 @@
         </footer>
     </body>
 </html>
-
-
